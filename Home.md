@@ -1,1 +1,1 @@
-This is an implementation of the paper "Fully automatic brain tumor segmentation with deep learning-based selective attention using overlapping patches and multi-class weighted cross-entropy", this article is published in the Medical Image Analysis journal.
+This is an implementation of the paper "Fully automatic brain tumor segmentation with deep learning-based selective attention using overlapping patches and multi-class weighted cross-entropy". This article is published in the Medical Image Analysis journal, 2020.
